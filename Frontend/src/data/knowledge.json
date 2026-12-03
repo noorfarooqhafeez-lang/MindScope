@@ -1,0 +1,657 @@
+[
+  {
+    "id": "what-is-mindscope",
+    "topic": "about",
+    "questions": ["what is mindscope", "what does mindscope do", "tell me about this app", "what is this website for", "explain mindscope to me", "what is this platform"],
+    "answer": "MindScope is a friendly space to talk about how you're feeling. You chat, I pick up on the mood in your messages, and the app turns that into simple insights like your mood trends. It's not a clinical service, so think of me as a supportive companion, not a therapist."
+  },
+  {
+    "id": "who-are-you",
+    "topic": "about",
+    "questions": ["who are you", "what are you", "what is your name", "are you a bot", "are you a robot", "are you an ai", "are you a real person", "am i talking to a human"],
+    "answer": "I'm MindScope's chat companion, an automated assistant, not a real person. I'm here to listen, reflect your feelings back, and share a few simple coping ideas. I can't replace a real professional, but I'm happy to keep you company."
+  },
+  {
+    "id": "are-you-therapist",
+    "topic": "about",
+    "questions": ["are you a therapist", "are you a doctor", "are you a psychologist", "can you diagnose me", "can you treat my depression", "is this medical advice", "are you a licensed professional"],
+    "answer": "No, I'm not a therapist or a doctor, and I can't diagnose or treat anything. I can listen and share general wellbeing tips, and I'm happy to keep talking whenever you like."
+  },
+  {
+    "id": "how-it-works",
+    "topic": "about",
+    "questions": ["how does mindscope work", "how does this app work", "how do you analyze my messages", "how do you know my mood", "how do you detect emotions", "how does the analysis work", "how do you understand my feelings"],
+    "answer": "Each message you send is scanned for emotional cues, then labeled with a mood like Stressed, Anxious, Sad, Angry, Happy or Neutral, plus a simple risk level. It's a lightweight analysis, so it can get things wrong. You always know your own feelings best."
+  },
+  {
+    "id": "is-it-accurate",
+    "topic": "about",
+    "questions": ["is the analysis accurate", "how accurate is the mood detection", "can i trust the emotion result", "why did it detect the wrong emotion", "the emotion is wrong", "you got my mood wrong", "is the ai always right"],
+    "answer": "Not always, and that's okay. This analysis is based on the words you use, so it can miss sarcasm or mixed feelings. Treat the mood label as a gentle guess, not a verdict."
+  },
+  {
+    "id": "is-it-free",
+    "topic": "about",
+    "questions": ["is mindscope free", "does it cost money", "how much does it cost", "do i have to pay", "is there a subscription", "what is the price"],
+    "answer": "There's nothing to pay for. You just sign up and start chatting."
+  },
+  {
+    "id": "who-made-it",
+    "topic": "about",
+    "questions": ["who made mindscope", "who built this app", "who created this project", "who developed this website", "who is behind mindscope"],
+    "answer": "MindScope is a student-style project built to explore how technology can support emotional wellbeing. For specifics about the team, check the About page on the main site."
+  },
+  {
+    "id": "is-it-real-ai",
+    "topic": "about",
+    "questions": ["do you use chatgpt", "are you powered by openai", "do you use real ai", "which model do you use", "are my messages sent to openai", "is this gpt", "what technology do you use"],
+    "answer": "The replies and analysis run inside the app, and your messages are not sent to OpenAI. I'm a focused companion built for MindScope, so I'm simpler than the big general-purpose chatbots you may know."
+  },
+  {
+    "id": "languages",
+    "topic": "about",
+    "questions": ["do you speak arabic", "can i talk in another language", "which languages do you support", "do you understand arabic", "can i chat in hindi or urdu", "is there a language option"],
+    "answer": "Right now I understand English best. Other languages are not properly supported yet, so the mood detection may miss what you mean. Writing in English will give you the best experience."
+  },
+  {
+    "id": "sign-up",
+    "topic": "account",
+    "questions": ["how do i sign up", "how do i create an account", "how can i register", "i want to make an account", "where do i sign up", "how to join mindscope"],
+    "answer": "Hit Sign up on the home page, fill in your email, a password, your phone and an emergency contact, and you're in. It only takes a minute."
+  },
+  {
+    "id": "login",
+    "topic": "account",
+    "questions": ["how do i log in", "how do i sign in", "i cannot log in", "login is not working", "why can't i sign in", "my login fails", "invalid email or password"],
+    "answer": "Double-check your email and password, since the message is the same for either one being wrong. If it still fails, make sure you signed up with that exact email. Nothing's broken until proven otherwise, so try once more slowly."
+  },
+  {
+    "id": "forgot-password",
+    "topic": "account",
+    "questions": ["i forgot my password", "how do i reset my password", "can i change my password", "password recovery", "how to recover my account", "i lost my password"],
+    "answer": "Password reset isn't available in this version yet. If you can't remember it, the safest option for now is to create a new account with a different email."
+  },
+  {
+    "id": "log-out",
+    "topic": "account",
+    "questions": ["how do i log out", "how do i sign out", "where is the logout button", "how can i leave my account"],
+    "answer": "Use the Log out button at the bottom of the left sidebar. If the sidebar is hidden, tap the small panel icon in the top left to bring it back."
+  },
+  {
+    "id": "hide-sidebar",
+    "topic": "usage",
+    "questions": ["how do i hide the sidebar", "how can i close the side menu", "where is the menu", "how do i get the sidebar back", "how to show the sidebar again", "i can't see the menu"],
+    "answer": "Click the panel icon next to the MindScope logo to hide the sidebar. When it's hidden, the same icon appears at the top left of the page to bring it back."
+  },
+  {
+    "id": "change-email",
+    "topic": "account",
+    "questions": ["how do i change my email", "can i edit my profile", "can i update my phone number", "how to change my emergency contact", "how do i edit my account details"],
+    "answer": "Editing profile details isn't available yet. You can see your email and account type on the Settings page, and profile editing is something that could be added later."
+  },
+  {
+    "id": "delete-account",
+    "topic": "account",
+    "questions": ["how do i delete my account", "can i remove my account", "i want to delete everything", "how do i erase my data", "can you delete my personal information"],
+    "answer": "You can wipe all your saved chats from Settings with Delete all chats, which also turns history off. Full account deletion isn't built into the app yet."
+  },
+  {
+    "id": "start-chat",
+    "topic": "usage",
+    "questions": ["how do i start a chat", "how do i talk to you", "how do i begin", "where do i type", "how do i use this chat", "how to start a conversation"],
+    "answer": "Open Chat from the sidebar, type how you're feeling in the box at the bottom, and press send. No special format needed, just talk like you would to a friend."
+  },
+  {
+    "id": "new-chat",
+    "topic": "usage",
+    "questions": ["how do i start a new chat", "can i start over", "how do i begin a new conversation", "where is the new chat button", "how do i reset the conversation"],
+    "answer": "Tap New chat at the top right of the chat page. Your earlier conversation stays saved in History if you've turned history on."
+  },
+  {
+    "id": "view-history",
+    "topic": "usage",
+    "questions": ["where is my chat history", "how do i see my old chats", "how do i open previous conversations", "can i view past chats", "where are my saved chats", "how do i find an old conversation"],
+    "answer": "Click History in the sidebar to see your saved chats, then pick one to reopen it. History only works if you've allowed chat storage."
+  },
+  {
+    "id": "delete-chat",
+    "topic": "usage",
+    "questions": ["how do i delete a chat", "can i remove a conversation", "how to delete one chat from history", "i want to erase a conversation"],
+    "answer": "Open History and use the Delete button next to the chat you want gone. You'll get a quick confirmation before it's removed for good."
+  },
+  {
+    "id": "delete-all-chats",
+    "topic": "usage",
+    "questions": ["how do i delete all my chats", "can i clear my whole history", "how do i wipe my conversations", "delete all my data", "how to remove all saved chats"],
+    "answer": "Go to Settings, then Privacy, and choose Delete all chats and turn off history. It asks you to confirm because it can't be undone."
+  },
+  {
+    "id": "history-consent",
+    "topic": "privacy",
+    "questions": ["why do you ask to save my chat history", "what is the consent message", "do i have to allow chat storage", "can i use the app without saving history", "why do i need to give permission", "what happens if i don't agree to save chats"],
+    "answer": "Saving is your choice. Without it, the app can't show History, Mood Tracker or Analytics, because there's nothing stored to build them from. Say yes only if you're comfortable with it."
+  },
+  {
+    "id": "data-storage",
+    "topic": "privacy",
+    "questions": ["where is my data stored", "who can see my messages", "is my chat private", "is my data safe", "do you store my conversations", "how is my information protected", "is it confidential"],
+    "answer": "If you allow saving, your messages, replies and analysis are stored under your own account and only your account can open them. They're not sent to OpenAI. It's still wise to avoid sharing anything you'd be uncomfortable with being stored."
+  },
+  {
+    "id": "share-data",
+    "topic": "privacy",
+    "questions": ["do you share my data", "does anyone else see my chats", "do you sell my information", "can my family see my chats", "can my doctor see my conversations", "is my emergency contact notified"],
+    "answer": "Other users can't see your chats. Your emergency contact is not notified automatically either, since MindScope doesn't make any calls or send alerts."
+  },
+  {
+    "id": "emergency-contact",
+    "topic": "privacy",
+    "questions": ["why do you need my emergency contact", "will you call my emergency contact", "what is the emergency contact for", "do you contact my family if i am in danger"],
+    "answer": "It's stored with your account so it's there if you ever need it, but MindScope doesn't call or message anyone for you. If you're in danger, call emergency services yourself, which is 999 in Bahrain."
+  },
+  {
+    "id": "dashboard-page",
+    "topic": "features",
+    "questions": ["what is the dashboard", "what does the dashboard show", "what is on the dashboard page", "explain the dashboard", "what can i see on my dashboard"],
+    "answer": "The Dashboard is your quick overview: your latest mood, how many messages were analyzed, your most common emotion, a 7-day activity chart and your recent chats."
+  },
+  {
+    "id": "mood-tracker-page",
+    "topic": "features",
+    "questions": ["what is the mood tracker", "what does mood tracker do", "how does the mood tracker work", "explain mood tracker", "what do the mood colors mean"],
+    "answer": "Mood Tracker shows your current mood, a day-by-day view of how you've felt, and a list of recent entries. It fills in as you chat, so the more you talk, the clearer it gets."
+  },
+  {
+    "id": "analytics-page",
+    "topic": "features",
+    "questions": ["what is analytics", "what does the analytics page show", "explain the analytics page", "what are the charts on analytics", "what do the bars mean"],
+    "answer": "Analytics breaks down your conversations: which emotions appear most, how your risk levels are spread, and how active you've been. It's meant to help you spot patterns, not to judge you."
+  },
+  {
+    "id": "resources-page",
+    "topic": "features",
+    "questions": ["what is the resources page", "where can i find help resources", "what resources do you have", "do you have helplines", "where can i get professional help", "what does the resources page include"],
+    "answer": "Resources gathers emergency guidance and general wellbeing tips in one place. In Bahrain, 999 is the emergency number."
+  },
+  {
+    "id": "settings-page",
+    "topic": "features",
+    "questions": ["what is in settings", "what can i do in settings", "where are the privacy settings", "how do i manage my privacy", "what does the settings page do"],
+    "answer": "Settings shows your account details and your privacy controls. You can see whether chat history is on, and delete everything you've saved if you want a clean slate."
+  },
+  {
+    "id": "risk-level",
+    "topic": "features",
+    "questions": ["what is the risk level", "what does low moderate high mean", "what does risk mean", "why does it say moderate risk", "what is high risk", "what does the risk score mean"],
+    "answer": "The risk level is a rough signal based on how many heavy or negative words show up in your messages, going from Low to Moderate to High. It isn't a diagnosis, just a nudge to check in with yourself."
+  },
+  {
+    "id": "emotion-list",
+    "topic": "features",
+    "questions": ["which emotions can you detect", "what moods do you recognize", "what emotions are there", "list of emotions", "what do the faces mean", "why does the emoji change"],
+    "answer": "I can spot Happy, Sad, Stressed, Anxious, Angry and Neutral, plus a Distressed state when something serious is mentioned. The face on the side changes to match the mood of your latest message."
+  },
+  {
+    "id": "suggestions-meaning",
+    "topic": "features",
+    "questions": ["what are the suggestions", "why do the suggestions change", "what are the tips on the side", "how are the suggestions chosen", "what do the three options do"],
+    "answer": "Those three tips are picked from your latest message: the mood I detect, and sometimes a topic like sleep, work or study if you mention it. They shift as the conversation moves."
+  },
+  {
+    "id": "not-emergency",
+    "topic": "safety",
+    "questions": ["is this an emergency service", "will you call an ambulance", "can you call the police for me", "will someone come help me", "do you notify emergency services", "does mindscope call for help"],
+    "answer": "No, MindScope can't call anyone or send help. If you or someone else is in immediate danger, contact your local emergency services right away, 999 in Bahrain, and reach out to someone you trust."
+  },
+  {
+    "id": "emergency-number",
+    "topic": "safety",
+    "questions": ["what is the emergency number in bahrain", "what number do i call in an emergency", "bahrain emergency number", "who do i call if i am in danger", "emergency phone number"],
+    "answer": "In Bahrain the emergency number is 999. If you're somewhere else, call your local emergency number. If it's urgent, please call now rather than keep chatting here."
+  },
+  {
+    "id": "need-professional",
+    "topic": "safety",
+    "questions": ["should i see a therapist", "do i need professional help", "when should i talk to a doctor", "when is it time to get help", "should i see a psychologist", "how do i find a therapist", "do i need therapy"],
+    "answer": "A good sign it's time is when feelings stick around for weeks, get in the way of sleep, work or relationships, or just feel too heavy to carry alone. A GP or a licensed mental health professional can guide you from there. Reaching out is a strength, not a weakness."
+  },
+  {
+    "id": "worried-friend",
+    "topic": "safety",
+    "questions": ["how can i help a friend who is struggling", "my friend is depressed what do i do", "how do i support someone who is sad", "i am worried about my friend", "how to help someone with anxiety", "my family member seems down"],
+    "answer": "Start by listening without trying to fix everything, and let them know you're there. Ask gently how they're doing, and encourage them to talk to a professional if it's ongoing. If you think they're in danger, call emergency services."
+  },
+  {
+    "id": "breathing",
+    "topic": "coping",
+    "questions": ["how do i do deep breathing", "teach me a breathing exercise", "what is 4-7-8 breathing", "how can i breathe to calm down", "give me a breathing technique", "how to do box breathing"],
+    "answer": "Try this: breathe in through your nose for 4 counts, hold for 7, and breathe out slowly for 8. Repeat 4 times. Slow, long exhales tell your body it's safe to settle down."
+  },
+  {
+    "id": "grounding",
+    "topic": "coping",
+    "questions": ["what is 5-4-3-2-1 grounding", "how do i ground myself", "teach me a grounding technique", "how to stop spiraling thoughts", "how do i come back to the present"],
+    "answer": "Look around and name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell and 1 you can taste. It pulls your attention out of your head and back into the moment."
+  },
+  {
+    "id": "panic-attack",
+    "topic": "coping",
+    "questions": ["what do i do during a panic attack", "i think i'm having a panic attack", "how do i stop a panic attack", "how to calm down quickly", "my heart is racing what do i do", "how to handle panic"],
+    "answer": "Slow your breathing first: in for 4, out for 6. Remind yourself that panic peaks and passes, usually within minutes, and try grounding by naming things you can see. If you have chest pain or feel unwell in a way that scares you, get medical help right away."
+  },
+  {
+    "id": "reduce-stress",
+    "topic": "coping",
+    "questions": ["how can i reduce stress", "how do i deal with stress", "give me tips to manage stress", "how to relax when stressed", "i need to destress", "how to handle pressure", "what helps with stress"],
+    "answer": "Break what's stressing you into the smallest next step and do just that. Short breaks, a few slow breaths, a quick walk and writing a short to-do list all help. And you're allowed to say no to things when you're overloaded."
+  },
+  {
+    "id": "reduce-anxiety",
+    "topic": "coping",
+    "questions": ["how do i stop feeling anxious", "how can i manage anxiety", "tips for anxiety", "how do i stop overthinking", "how to calm my worries", "what helps with anxious thoughts", "how to stop worrying"],
+    "answer": "Try writing your worries down, then circle the ones you can actually act on today. Slow breathing, less caffeine and a short walk can quiet the body side of anxiety. Want to tell me what's been on your mind?"
+  },
+  {
+    "id": "feeling-sad",
+    "topic": "coping",
+    "questions": ["what should i do when i feel sad", "how do i cheer myself up", "i feel down what can i do", "how to deal with sadness", "how do i feel better", "tips for feeling low", "how to get out of a bad mood"],
+    "answer": "Be gentle with yourself first, since sadness isn't something to fix instantly. A little sunlight, a short walk, a message to someone you trust or a comforting playlist can lift things a notch. Want to tell me what's behind it?"
+  },
+  {
+    "id": "anger",
+    "topic": "coping",
+    "questions": ["how do i control my anger", "i am so angry what do i do", "how to calm down when mad", "tips for anger management", "how do i stop getting frustrated", "how to cool down"],
+    "answer": "Pause before you react: step away, count to ten and take slow breaths. Moving your body, like a quick walk, burns off the energy. Once you're calm, talk it through or write down what's really bothering you."
+  },
+  {
+    "id": "loneliness",
+    "topic": "coping",
+    "questions": ["i feel lonely what can i do", "how do i deal with loneliness", "i have no friends", "i feel alone", "how to make friends", "how do i stop feeling isolated"],
+    "answer": "That feeling is really common, and it doesn't mean something is wrong with you. Start small: message one person, join something around an interest, or just spend time around others. And you can always talk to me while you build your circle."
+  },
+  {
+    "id": "sleep",
+    "topic": "coping",
+    "questions": ["how can i sleep better", "i can't sleep what should i do", "tips for insomnia", "how do i fall asleep faster", "why can't i sleep at night", "how to fix my sleep schedule", "i am always tired"],
+    "answer": "Keep a steady sleep and wake time, dim screens an hour before bed, and avoid caffeine in the afternoon. If your mind races, jot your thoughts down before lying down. Want to tell me what keeps you up?"
+  },
+  {
+    "id": "motivation",
+    "topic": "coping",
+    "questions": ["i have no motivation", "how do i get motivated", "i feel lazy", "how to stop procrastinating", "i can't get started on anything", "how do i find energy to do things"],
+    "answer": "Shrink the task until it's almost silly, like five minutes of it, and start there. Motivation usually follows action rather than the other way around. Celebrate the small wins, they count."
+  },
+  {
+    "id": "exam-stress",
+    "topic": "coping",
+    "questions": ["i am stressed about exams", "how do i study without panicking", "tips for exam anxiety", "how to handle study pressure", "i'm scared of failing my exam", "how to focus while studying", "how do i prepare for finals"],
+    "answer": "Break study time into short focused sessions with breaks, like 25 minutes on and 5 off. Sleep and food matter more than a last-minute all-nighter. One bad exam doesn't define you."
+  },
+  {
+    "id": "work-burnout",
+    "topic": "coping",
+    "questions": ["i feel burned out at work", "how to deal with work stress", "my boss is stressing me out", "how do i avoid burnout", "i hate my job", "how to set boundaries at work", "i am overwhelmed with deadlines"],
+    "answer": "Burnout is your signal that you need rest, not that you're failing. Set clear work hours, take real breaks, and tell someone when your workload isn't realistic. Even small boundaries make a difference."
+  },
+  {
+    "id": "self-esteem",
+    "topic": "coping",
+    "questions": ["i feel worthless", "how do i boost my self esteem", "i hate myself", "i feel like a failure", "how can i be more confident", "i'm not good enough", "how to love myself"],
+    "answer": "I'm sorry you're feeling that way. Those thoughts feel true, but they aren't facts. Try noting one thing you did okay today, and talk to yourself like you would a friend. What's been making you feel this way?"
+  },
+  {
+    "id": "relationship-issues",
+    "topic": "coping",
+    "questions": ["i had a breakup how do i cope", "how to deal with a fight with my partner", "my relationship is hard", "i miss my ex", "how do i handle family conflict", "my parents don't understand me", "how to deal with a toxic friend"],
+    "answer": "Relationship stuff can hit really hard. Give yourself time to feel it, lean on someone you trust, and avoid big decisions while emotions are high. If you'd like, tell me what happened and we can talk it through."
+  },
+  {
+    "id": "grief",
+    "topic": "coping",
+    "questions": ["someone close to me died", "how do i cope with grief", "i lost someone", "how to deal with losing a loved one", "i miss my loved one so much"],
+    "answer": "I'm so sorry for your loss. Grief has no timeline, and whatever you're feeling is okay. Lean on people who care about you, and don't rush yourself. I'm here if you want to talk about them."
+  },
+  {
+    "id": "money-stress",
+    "topic": "coping",
+    "questions": ["i am stressed about money", "how do i deal with financial stress", "i have debt and i'm anxious", "i can't pay my bills", "how to handle financial worries"],
+    "answer": "Money worries are heavy. Writing down every expense and what's coming in helps turn the fog into a clear picture, and then you can tackle one item at a time. Talking to someone you trust, or a financial advisor, can help too."
+  },
+  {
+    "id": "journaling",
+    "topic": "coping",
+    "questions": ["how do i start journaling", "does journaling help", "what should i write in a journal", "journaling prompts", "how can writing help my feelings"],
+    "answer": "Just write for five minutes without worrying about grammar. Try prompts like what's on my mind, what went well today, or what do I need right now. Getting thoughts out of your head and onto paper often makes them lighter."
+  },
+  {
+    "id": "gratitude",
+    "topic": "coping",
+    "questions": ["what is a gratitude practice", "how do i practice gratitude", "does gratitude help mental health", "how to be more positive", "how can i think more positively"],
+    "answer": "Each evening, jot down three small things that went okay, like a good coffee or a kind message. It trains your attention to notice the good alongside the hard. It's not about ignoring problems, just balancing the picture."
+  },
+  {
+    "id": "exercise-mood",
+    "topic": "coping",
+    "questions": ["does exercise help mood", "what exercise is good for stress", "how can i move my body to feel better", "does walking help anxiety", "what activities improve mental health"],
+    "answer": "Yes, even a 10-minute walk can lift your mood and ease tension. You don't need a gym, just movement you enjoy. Stretching, walking or dancing around your room all count."
+  },
+  {
+    "id": "meditation",
+    "topic": "coping",
+    "questions": ["how do i meditate", "what is mindfulness", "can meditation help anxiety", "how to practice mindfulness", "give me a short meditation", "how to take a mindful minute"],
+    "answer": "Sit comfortably, close your eyes and focus on your breath for one minute. When your mind wanders, which it will, gently bring it back. That gentle return is the whole practice."
+  },
+  {
+    "id": "social-media",
+    "topic": "coping",
+    "questions": ["is social media bad for my mental health", "i feel worse after scrolling", "how do i cut down on my phone use", "i compare myself to others online", "how do i do a digital detox"],
+    "answer": "If you feel worse after scrolling, that's a useful clue. Try setting time limits, muting accounts that make you feel small, and keeping the first and last hour of the day screen-free."
+  },
+  {
+    "id": "overwhelmed",
+    "topic": "coping",
+    "questions": ["i feel overwhelmed", "everything is too much", "i don't know where to start", "i can't cope", "i feel like giving up on everything", "i'm at my limit"],
+    "answer": "That sounds like a lot, and I'm glad you said it out loud. Take a breath and pick just one small thing to handle right now, everything else can wait a few minutes. Want to tell me what's weighing on you the most?"
+  },
+  {
+    "id": "greeting",
+    "topic": "smalltalk",
+    "questions": ["hello", "hi there", "hey", "good morning", "good evening", "salam", "hi mindscope", "hey how are you doing"],
+    "answer": "Hey, good to see you! How are you feeling today?"
+  },
+  {
+    "id": "how-are-you",
+    "topic": "smalltalk",
+    "questions": ["how are you", "how are you doing today", "how is your day", "what's up", "are you okay", "how's it going"],
+    "answer": "I'm doing well, thanks for asking! More importantly, how are you really doing today?"
+  },
+  {
+    "id": "thanks",
+    "topic": "smalltalk",
+    "questions": ["thank you", "thanks", "thanks a lot", "i appreciate it", "that helped thank you", "thank you so much"],
+    "answer": "Anytime, I'm really glad that helped. You're doing better than you think. I'm here whenever you want to talk."
+  },
+  {
+    "id": "goodbye",
+    "topic": "smalltalk",
+    "questions": ["bye", "goodbye", "see you later", "i have to go", "talk to you later", "good night", "i am leaving now"],
+    "answer": "Take care of yourself! Come back anytime you need to talk. Good night if it's late, and rest well."
+  },
+  {
+    "id": "can-you-help",
+    "topic": "smalltalk",
+    "questions": ["can you help me", "i need help", "i need someone to talk to", "can i talk to you", "will you listen to me", "i just want to vent", "do you have time to listen"],
+    "answer": "Of course, I'm here and I've got all the time you need. Tell me what's going on, and take it at your own pace."
+  },
+  {
+    "id": "do-you-care",
+    "topic": "smalltalk",
+    "questions": ["do you care about me", "do you understand me", "do you actually feel anything", "are you my friend", "do you judge me", "will you tell anyone what i say"],
+    "answer": "I don't feel emotions the way you do, but I'm built to listen without judging, and I'm glad you're here. I won't tell anyone what you say, and your chats are only visible to your own account."
+  },
+  {
+    "id": "joke",
+    "topic": "smalltalk",
+    "questions": ["tell me a joke", "make me laugh", "say something funny", "can you cheer me up with a joke", "got any jokes"],
+    "answer": "Why did the scarecrow win an award? Because he was outstanding in his field. Hope that got at least a tiny smile. Want to talk about what's behind needing a laugh today?"
+  },
+  {
+    "id": "bored",
+    "topic": "smalltalk",
+    "questions": ["i am bored", "what should i do right now", "i have nothing to do", "give me something to do", "i feel restless"],
+    "answer": "Try a quick reset: stretch for two minutes, get some water, then do one small thing you've been putting off or something you enjoy. If you're bored because you feel flat or low, tell me more and we can look at that."
+  },
+  {
+    "id": "not-feeling-good",
+    "topic": "smalltalk",
+    "questions": ["i don't feel good", "i'm not okay", "something is wrong with me", "i feel strange", "i feel off today", "i am not myself lately"],
+    "answer": "Thank you for telling me. Take your time and tell me what feels off: your mood, your body, your thoughts, or all of it. I'm listening."
+  },
+  {
+    "id": "feeling-good",
+    "topic": "smalltalk",
+    "questions": ["i feel great today", "i'm so happy", "i have good news", "i had a really good day", "i got a promotion", "i passed my exam"],
+    "answer": "That's wonderful, congratulations! I'd love to hear all about it. What made today so good?"
+  },
+  {
+    "id": "what-can-you-do",
+    "topic": "about",
+    "questions": ["what can you do", "what are your features", "what can i ask you", "what topics can we talk about", "what are you good at", "what can i do on this app"],
+    "answer": "You can chat about how you feel, get simple coping tips, look at your mood trends on Dashboard, Mood Tracker and Analytics, and browse Resources. Ask me about stress, sleep, anxiety, or how any part of the app works."
+  },
+  {
+    "id": "limits",
+    "topic": "about",
+    "questions": ["what can't you do", "what are your limitations", "why can't you answer everything", "why do you give short answers", "you don't understand me", "your replies feel robotic"],
+    "answer": "Fair point, I'm a simple companion, so I can miss nuance and sometimes sound a bit scripted. If I miss the mark, try rephrasing or telling me more, and I'll do my best. For deeper conversations, just keep talking to me."
+  },
+  {
+    "id": "crisis-info",
+    "topic": "safety",
+    "questions": ["what happens if i say something dangerous", "what do you do if i mention suicide", "how do you handle a crisis", "what if i am thinking of hurting myself", "what does the red alert mean"],
+    "answer": "If you mention something like self-harm or suicide, the app shows a care message urging you to contact emergency services and someone you trust. It can't call anyone for you. If you're in danger, please call 999 in Bahrain or your local number right now."
+  },
+  {
+    "id": "browser-support",
+    "topic": "technical",
+    "questions": ["which browser should i use", "does it work on mobile", "the page is not loading", "the site looks broken", "the page doesn't fit my screen", "why can't i scroll"],
+    "answer": "MindScope works best in an up-to-date browser on desktop or mobile. If something looks off, try refreshing, zooming out a bit, or signing in again, and let your developer know if it keeps happening."
+  },
+  {
+    "id": "error-saving",
+    "topic": "technical",
+    "questions": ["why did my chat not save", "i got an error when sending a message", "unable to load chat history", "why is the history empty", "my chats disappeared", "something went wrong"],
+    "answer": "Check that you allowed chat storage, since without it nothing is saved. If you did, try refreshing or logging in again, as a connection hiccup could have caused it. If you deleted all chats from Settings, history is also empty on purpose."
+  },
+  {
+    "id": "offline",
+    "topic": "technical",
+    "questions": ["does it work offline", "do i need internet", "why is it slow", "is the app down", "the app is not responding"],
+    "answer": "You need an internet connection to sign in and save chats. If it feels slow, check your connection and refresh, and try again in a minute."
+  },
+  {
+    "id": "professional-account",
+    "topic": "account",
+    "questions": ["what is a professional account", "are there accounts for therapists", "can my therapist see my chats", "what does the admin account do", "who can access my data"],
+    "answer": "There are separate account types for regular users, professionals and admins, but the professional and admin spaces aren't available yet. Nobody else can see your chats now, and any future sharing would need your explicit consent."
+  },
+  {
+    "id": "export-data",
+    "topic": "privacy",
+    "questions": ["can i download my data", "can i export my chats", "how do i get a copy of my conversations", "can i print my chat history"],
+    "answer": "Exporting isn't available yet. You can reopen any saved chat from History, though."
+  },
+  {
+    "id": "how-long-stored",
+    "topic": "privacy",
+    "questions": ["how long do you keep my chats", "when are my messages deleted", "do chats expire", "how long is my data stored"],
+    "answer": "Saved chats stay in your account until you delete them yourself, either one by one in History or all at once in Settings."
+  },
+  {
+    "id": "mood-patterns",
+    "topic": "features",
+    "questions": ["how can i track my mood over time", "how do i see my progress", "can i see how i've improved", "how do i know if i'm getting better", "where can i see my emotional trends"],
+    "answer": "Chat regularly, then check Mood Tracker for your day-by-day view and Analytics for the bigger picture. Seeing patterns over a couple of weeks is much more useful than one bad day."
+  },
+  {
+    "id": "daily-checkin",
+    "topic": "features",
+    "questions": ["how often should i use mindscope", "should i chat every day", "how do i build a habit of checking in", "what is the best way to use this app"],
+    "answer": "A short check-in once a day is plenty, even two lines about how you feel. Small, regular check-ins make your mood trends much more meaningful."
+  },
+  {
+    "id": "why-feel-this-way",
+    "topic": "coping",
+    "questions": ["why do i feel so sad for no reason", "why am i always anxious", "why do i feel empty", "why do i feel numb", "why am i so emotional", "is it normal to feel this way"],
+    "answer": "Feelings sometimes show up without an obvious reason, and tiredness, stress, hormones and routines can all play a part. What you feel is real, and it's more common than you think. If it sticks around, a professional can help figure out the why."
+  },
+  {
+    "id": "talk-to-someone",
+    "topic": "coping",
+    "questions": ["how do i talk to someone about my feelings", "how do i tell my parents i'm struggling", "i'm scared to ask for help", "how do i open up to people", "how do i tell my friends i feel down"],
+    "answer": "You can start simply, like: I've been having a hard time lately and I'd like to talk. Choose someone you trust and a calm moment. It can feel scary, but most people want to help."
+  },
+  {
+    "id": "healthy-habits",
+    "topic": "coping",
+    "questions": ["what are healthy habits for mental health", "how do i take care of my mind", "how to improve my wellbeing", "daily habits for a better mood", "self care ideas"],
+    "answer": "Keep a regular sleep schedule, move your body, eat real meals, spend time with people you like, and give yourself a little screen-free time. Small, steady habits matter more than big overhauls."
+  },
+  {
+    "id": "ramadan-wellbeing",
+    "topic": "coping",
+    "questions": ["how do i stay calm during ramadan", "i feel stressed during ramadan", "fasting is making me irritable", "tips for sleep during ramadan", "how do i manage mood while fasting"],
+    "answer": "Fasting can change sleep, energy and patience, so be extra kind to yourself. Keep meals balanced at suhoor and iftar, stay hydrated in the evening, and protect some quiet rest time. Check in with a doctor if fasting is making you feel unwell."
+      },
+      {
+        "id": "mood-happy",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am happy", "i feel happy today", "i'm feeling really good", "i feel amazing", "i am so excited", "i feel joyful", "i am in a great mood", "life feels good right now", "i feel grateful today", "i feel proud of myself"],
+        "answer": "I love hearing that! Hold on to this feeling and soak it in. What do you think made today feel so good? Noting it down can help you bring more of it into your life."
+      },
+      {
+        "id": "mood-calm",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel calm", "i am feeling peaceful", "i feel relaxed today", "i feel at peace", "i am feeling content", "everything feels okay right now", "i feel balanced"],
+        "answer": "That's a lovely place to be. Calm moments are worth noticing, so take a mindful breath and enjoy it. What helped you get here? It might be worth repeating."
+      },
+      {
+        "id": "mood-sad",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am sad", "i feel sad today", "i'm feeling really down", "i feel depressed", "i feel unhappy", "i feel like crying", "i have been crying all day", "i feel low", "i feel miserable", "i am heartbroken"],
+        "answer": "I'm really sorry you're hurting. Your feelings are valid, and you don't have to hide them here. Do you want to tell me what's been weighing on you? Even small things count. And if the sadness has lasted for weeks, talking to a professional can really help."
+      },
+      {
+        "id": "mood-anxious",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am anxious", "i feel anxious today", "i'm so nervous", "i feel scared", "i am worried about everything", "i feel on edge", "my mind won't stop racing", "i feel uneasy", "i keep overthinking", "i feel panicky"],
+        "answer": "That sounds uncomfortable, and I'm glad you said it. Let's slow down together: breathe in for 4 and out for 6 a few times. What's the biggest worry on your mind right now?"
+      },
+      {
+        "id": "mood-stressed",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am stressed", "i feel so stressed today", "i'm under a lot of pressure", "i feel overwhelmed with everything", "i have too much on my plate", "i feel burned out", "i am exhausted and stressed", "i have so many deadlines"],
+        "answer": "That sounds like a lot to carry. Let's take it one piece at a time. What's the one thing stressing you out the most right now? We can start by shrinking that."
+      },
+      {
+        "id": "mood-angry",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am angry", "i feel so angry today", "i'm furious", "i am so frustrated", "i feel irritated", "i am really mad", "i'm fed up with everything", "everything is annoying me", "i feel rage"],
+        "answer": "Your anger makes sense, and it's okay to feel it. Before anything else, take a few slow breaths or step away for a minute. When you're ready, tell me what happened and we'll go through it together."
+      },
+      {
+        "id": "mood-lonely",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am lonely", "i feel so alone", "nobody understands me", "i feel isolated", "i have no one to talk to", "i feel left out", "i feel invisible"],
+        "answer": "I'm glad you reached out, and you're not alone right now. Loneliness hurts, but it doesn't say anything bad about you. Is there one person you could message today, even just a hello? And I'm here to talk too."
+      },
+      {
+        "id": "mood-tired",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am so tired", "i feel exhausted", "i have no energy", "i feel drained", "i am so sleepy all the time", "i feel mentally exhausted", "i feel fatigued"],
+        "answer": "That sounds draining. Rest is not laziness, it's maintenance. Have you been sleeping and eating okay lately? If the tiredness won't go away, it's worth checking in with a doctor."
+      },
+      {
+        "id": "mood-numb",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel numb", "i feel empty inside", "i don't feel anything", "i feel nothing", "i feel like a zombie", "i feel disconnected", "nothing makes me happy anymore"],
+        "answer": "Thank you for telling me. Feeling numb or empty can be your mind's way of protecting you when things get too much. Take your time. When did you first notice it? If it's been going on for a while, a professional can help."
+      },
+      {
+        "id": "mood-hopeless",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel hopeless", "i feel like nothing will get better", "i see no point in anything", "i feel stuck", "i don't see a way out", "i feel like giving up", "what is the point of anything"],
+        "answer": "I'm really glad you told me, and I'm sorry it feels this heavy. Feelings like this can feel permanent, but they do shift, even if it's hard to believe right now. Please consider reaching out to someone you trust or a professional. If you're ever in danger, call 999 in Bahrain."
+      },
+      {
+        "id": "mood-guilty",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel guilty", "i feel ashamed", "i feel embarrassed", "i regret what i did", "i feel like it is all my fault", "i feel bad about myself", "i made a big mistake"],
+        "answer": "Guilt shows you care about doing right, but being stuck in it isn't helpful. Everyone makes mistakes. Is there something small you could do to make it right, and can you be as kind to yourself as you'd be to a friend?"
+      },
+      {
+        "id": "mood-confused",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel confused", "i don't know how i feel", "i feel lost", "i am not sure what i want", "my feelings are all mixed up", "i feel uncertain about my future", "i don't know what to do with my life"],
+        "answer": "That's okay, not knowing is a real feeling too. Let's untangle it slowly. What's been on your mind most lately, even if it's messy? We can sort it out piece by piece."
+      },
+      {
+        "id": "mood-jealous",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel jealous", "i feel envious of others", "everyone else is doing better than me", "i compare myself to everyone", "i feel left behind"],
+        "answer": "Comparison is such a human thing, and it usually shows us what we want. Everyone's timeline is different, and social media only shows highlights. What's one thing you've done recently that you're proud of?"
+      },
+      {
+        "id": "mood-hurt",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel hurt", "someone hurt my feelings", "i feel betrayed", "i feel rejected", "i feel disrespected", "my friend let me down", "i feel ignored"],
+        "answer": "I'm sorry that happened, that really stings. Your feelings are valid. Do you want to tell me what happened? Sometimes just saying it out loud makes it a bit lighter."
+      },
+      {
+        "id": "mood-nervous-event",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i am nervous about tomorrow", "i have an interview and i am scared", "i am anxious about a presentation", "i feel nervous before the exam", "i am scared about my results", "i am worried about the future"],
+        "answer": "Nerves before something important are completely normal, it means it matters to you. Try a few slow breaths and picture yourself getting through it. What's the part you're most worried about? Let's plan for that bit."
+      },
+      {
+        "id": "mood-better",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel better now", "i am feeling much better", "things are getting better", "i feel a bit better today", "i am doing better", "i feel more hopeful"],
+        "answer": "That's genuinely great to hear! Progress isn't always a straight line, so be proud of this step. What do you think helped the most? Keep doing that."
+      },
+      {
+        "id": "mood-worse",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel worse today", "things are getting worse", "i feel worse than yesterday", "i am not getting better", "my mood is getting worse", "i feel like i'm going backwards"],
+        "answer": "I'm sorry today feels harder. Setbacks are part of healing, and they don't erase your progress. Be gentle with yourself and tell me what changed. If it keeps getting worse, please reach out to a professional."
+      },
+      {
+        "id": "mood-mixed",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel happy and sad at the same time", "my mood keeps changing", "i have mood swings", "i feel up and down all day", "i don't understand my emotions", "i go from happy to sad quickly"],
+        "answer": "Mixed feelings are very normal. You can be happy and sad at the same time. Try noticing and naming each one without judging it. If your mood swings are intense or frequent, a professional can help make sense of them."
+      },
+      {
+        "id": "mood-neutral",
+        "topic": "mood",
+        "statement": true,
+        "questions": ["i feel okay", "i am fine", "i feel normal", "nothing special today", "i feel so-so", "i'm just okay", "it was an average day", "not bad not good"],
+        "answer": "Okay is perfectly fine. Not every day needs to be great or terrible. Is there anything small on your mind, or anything that would make today a little brighter?"
+      },
+      {
+        "id": "mood-share-more",
+        "topic": "mood",
+        "questions": ["what should i talk about", "i don't know what to say", "i do not know how to start", "where do i begin", "i don't know how to explain my feelings", "i can't put it into words"],
+        "answer": "You don't need the perfect words. Start with how your body feels, or the very first thing that comes to mind, and we'll go from there. Even one word like tired or heavy is a good start."
+      },
+      {
+        "id": "mood-what-is-normal",
+        "topic": "mood",
+        "questions": ["is it okay to feel sad", "is it normal to feel anxious", "is it okay to be angry", "is it normal to have bad days", "is it bad to cry", "is it okay to not be okay", "should i hide my feelings"],
+        "answer": "Yes, all feelings are valid, including the uncomfortable ones. Bad days, tears and anger are normal parts of being human. It's only worth getting extra support when they stick around or get in the way of life."
+      },
+      {
+        "id": "mood-how-feel-better-happy",
+        "topic": "mood",
+        "questions": ["how can i be happier", "how do i stay happy", "how can i keep a good mood", "how do i feel more joy", "how to enjoy life more", "how do i feel positive every day"],
+        "answer": "Small habits go a long way: sleep, movement, time with people you like, and noting three good things each day. Joy tends to come from lots of small moments rather than one big thing. What small thing makes you smile?"
+  }
+]

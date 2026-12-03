@@ -1,0 +1,136 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.navbar-scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 74px;
+  gap: 24px;
+}
+
+.navbar-brand {
+  display: inline-flex;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-link {
+  position: relative;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--body);
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--purple-600);
+}
+
+.nav-link.active {
+  color: var(--purple-600);
+  font-weight: 600;
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2.5px;
+  border-radius: 2px;
+  background: var(--purple-600);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-cta {
+  padding: 11px 20px;
+  font-size: 14px;
+}
+
+.navbar-burger {
+  display: none;
+  color: var(--ink);
+  padding: 6px;
+  border-radius: 8px;
+}
+
+@media (max-width: 1024px) {
+  .navbar-burger {
+    display: inline-flex;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 74px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+    padding: 16px 24px 22px;
+    display: none;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    text-align: left;
+    padding: 12px 10px;
+  }
+
+  .nav-link.active::after {
+    display: none;
+  }
+
+}
+
+@media (max-width: 480px) {
+  .navbar-inner {
+    gap: 8px;
+    padding: 0 12px;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+  .navbar-cta {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .navbar-brand .logo-text {
+    display: none;
+  }
+}

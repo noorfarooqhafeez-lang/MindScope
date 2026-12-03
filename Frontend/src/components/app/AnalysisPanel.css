@@ -1,0 +1,187 @@
+.analysis {
+  width: 300px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--line);
+  background: var(--white);
+  padding: 26px 22px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.analysis-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.emotion-face {
+  animation: face-pop 0.35s ease;
+}
+
+@keyframes face-pop {
+  from { transform: scale(0.6); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.analysis-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.analysis-card:hover {
+  border-color: var(--purple-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.analysis-label {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.emotion-name {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.risk-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.risk-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.15);
+}
+
+.suggestions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.suggestions li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 14px;
+  color: var(--body);
+}
+
+.suggestions li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--purple-400);
+}
+
+.suggestions-btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px 18px;
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .analysis {
+    width: 240px;
+    padding: 20px 14px;
+  }
+}
+
+@media (max-width: 700px) {
+  .analysis {
+    width: 100%;
+    flex: none;
+    max-height: 30%;
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+}
+
+.analysis-sub {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.analysis-note {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--body);
+  text-align: center;
+}
+
+.analysis-disclaimer {
+  margin: 0;
+  font-size: 11.5px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.emotion-bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.emotion-bars li {
+  display: grid;
+  grid-template-columns: 64px 1fr 38px;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--body);
+}
+
+.emotion-track {
+  height: 7px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.emotion-fill {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--purple-400);
+  transition: width 0.4s ease;
+}
+
+.emotion-pct {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
